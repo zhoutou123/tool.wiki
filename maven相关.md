@@ -7,5 +7,5 @@ mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> -DartifactId
     <artifact-id>: 要安装的JAR的 Artificial Id 
     <version>: JAR 版本 
     <packaging>: 打包类型，例如JAR
-# 2. 自定义maven框架
+# 2. 自定义maven项目原型
 [eclipse通过maven-archetype-plugin插件创建项目原型](https://blog.csdn.net/qq_28382071/article/details/58703549) 
