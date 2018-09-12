@@ -9,3 +9,5 @@ mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> -DartifactId
     <packaging>: 打包类型，例如JAR
 # 2. 自定义maven项目原型
 [eclipse通过maven-archetype-plugin插件创建项目原型](https://blog.csdn.net/qq_28382071/article/details/58703549) 
+# 3. 删除远程分支
+    `git push origin :br`
